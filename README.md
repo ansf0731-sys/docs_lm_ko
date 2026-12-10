@@ -83,13 +83,15 @@ pip install streamlit matplotlib pandas numpy  # 데모·시각화
 
 ## 5. 실행 방법 (Run)
 
+> 아래 모든 명령은 **저장소 루트(`docs_lm_ko/`)** 에서 실행합니다.
+> (All commands below run from the repository root `docs_lm_ko/`.)
+
 ### 5.1 불확실성 평가 (ECE / AUROC)
 ```bash
-cd scripts
-python uncertainty_eval.py \
-  --merged ../outputs/merged_qwen2vl_ko_doc_v4 \
-  --qa ../llama_factory_data/ko_doc_qa_eval.json \
-  --pages ../outputs/pages \
+python scripts/uncertainty_eval.py \
+  --merged outputs/merged_qwen2vl_ko_doc_v4 \
+  --qa llama_factory_data/ko_doc_qa_eval.json \
+  --pages outputs/pages \
   --limit 40
 ```
 산출물: `uncertainty_per_item.csv`, `uncertainty_summary.json`,
@@ -97,10 +99,10 @@ python uncertainty_eval.py \
 
 ### 5.2 오프라인 추론 검증 + Prompt A/B
 ```bash
-python offline_infer.py \
-  --merged ../outputs/merged_qwen2vl_ko_doc_v4 \
-  --qa ../llama_factory_data/ko_doc_qa_eval.json \
-  --pages ../outputs/pages \
+python scripts/offline_infer.py \
+  --merged outputs/merged_qwen2vl_ko_doc_v4 \
+  --qa llama_factory_data/ko_doc_qa_eval.json \
+  --pages outputs/pages \
   --limit 40
 ```
 산출물: `offline_summary.json`, `offline_failures.csv`,
@@ -108,14 +110,15 @@ python offline_infer.py \
 
 ### 5.3 시스템 데모 (Streamlit)
 ```bash
-streamlit run system_demo.py -- \
-  --merged ../outputs/merged_qwen2vl_ko_doc_v4 \
-  --pages ../outputs/pages
+streamlit run scripts/system_demo.py -- \
+  --merged outputs/merged_qwen2vl_ko_doc_v4 \
+  --pages outputs/pages
 ```
+> 윈도우 CMD 기준 경로 표기입니다. Linux/macOS에서는 구분자를 `/` 로 적어 주세요.
+> 성공 시 브라우저 `http://localhost:8501` 이 자동으로 열립니다.
+
 브라우저 `localhost:8501` 에서 문서 이미지 업로드 + 질문 입력 →
 답변과 함께 **토큰별 엔트로피 히트맵**(초록=확신 / 빨강=모름) 확인.
-
----
 
 ## 6. 학습 가중치에 대하여 (About Model Weights)
 
