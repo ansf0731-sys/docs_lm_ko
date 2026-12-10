@@ -1,0 +1,2597 @@
+[
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich two countries are comparing in the chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "[U.S., China]"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00160.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many orange data points have 15 value?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00453.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the difference between largest segment and sum of two smallest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "62"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00723.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the total percentage of Army and Coast Guard more than total percentage of Navy and Air Force?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00697.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "세금(tax) 금액은 얼마인가요?"
+      },
+      {
+        "role": "assistant",
+        "content": "52815"
+      }
+    ],
+    "images": [
+      "../llama_factory_data/images_cord/train_1.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the value of Favor graph 47 in Dec 2015?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00236.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the percentage value of None segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "23"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00492.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the percentage value of biggest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "49"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00572.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "가장 비싼 메뉴의 가격은 얼마인가요?"
+      },
+      {
+        "role": "assistant",
+        "content": "27500"
+      }
+    ],
+    "images": [
+      "../llama_factory_data/images_cord/train_11.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the largest segment is three times the value of smallest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00713.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does the green color represent?"
+      },
+      {
+        "from": "gpt",
+        "value": "Satisfied"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00346.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich line has bigger changes in values?"
+      },
+      {
+        "from": "gpt",
+        "value": "East Germany"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00056.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the rightmost value of Excellent/Good graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "46"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00404.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the highest percentage that you think Islam plays a Large role in the political life of Turkey?"
+      },
+      {
+        "from": "gpt",
+        "value": "69"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00326.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of smallest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00574.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the color of smallest segment gray?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00368.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference of value of safety of food and safety in medicine in the year 2016?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00209.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year the value of orange data point is smaller than green data point?"
+      },
+      {
+        "from": "gpt",
+        "value": "2013"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00323.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the median of all the green points below 40?"
+      },
+      {
+        "from": "gpt",
+        "value": "36"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00319.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the color of DK?"
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00560.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of line whose value always lies between other two?"
+      },
+      {
+        "from": "gpt",
+        "value": "Orange"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00276.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many pie are there in the chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00690.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the highest value of light blue graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "65"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00388.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "Orange"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00274.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year the Mexican governments campaign against drugs traffickers is making 47 percent progress?"
+      },
+      {
+        "from": "gpt",
+        "value": "2012"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00004.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the sum of median of orange data point from 2010 to 2012 and largest value of green data point?"
+      },
+      {
+        "from": "gpt",
+        "value": "122"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00341.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of DK segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00710.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the average of two largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "48"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00583.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn the chart, the red line denotes to?"
+      },
+      {
+        "from": "gpt",
+        "value": "Romney"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00382.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the value of smallest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00544.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the total add up value of highest value and lowest value of orange line?"
+      },
+      {
+        "from": "gpt",
+        "value": "122"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00307.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the product of all the values in 2015?"
+      },
+      {
+        "from": "gpt",
+        "value": "19800"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00039.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAfter which month Favor and Oppose line intersects?"
+      },
+      {
+        "from": "gpt",
+        "value": "May 2010"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00432.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum of the percentage of Advertising and Audience?"
+      },
+      {
+        "from": "gpt",
+        "value": "93"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00515.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the average of highest value of blue graph and rightmost value of red graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "91.5"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00077.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the percentage of Republican/Lean Rep in 2018 who say American allies in Europe should increase their spending on national defense?"
+      },
+      {
+        "from": "gpt",
+        "value": "59"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00050.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ratio of disapproval v/s approval of Obama's job in Dec. 2013?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.088889"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00353.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nDeduct the most unfavorable view from the most favorable view?"
+      },
+      {
+        "from": "gpt",
+        "value": "49"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00009.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen does the percentage of people who prefer democracy reach the peak?"
+      },
+      {
+        "from": "gpt",
+        "value": "2012"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00290.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of biggest section of the chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "Blue"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00648.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nTake highest value of \"Legal in all/most cases\" and rightmost value of \"Illegal in all/most cases\", add it and multiply it by 2?"
+      },
+      {
+        "from": "gpt",
+        "value": "204"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00253.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the color of Don't Know segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00764.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "소계(subtotal) 금액은 얼마인가요?"
+      },
+      {
+        "role": "assistant",
+        "content": "1346000"
+      }
+    ],
+    "images": [
+      "../llama_factory_data/images_cord/train_0.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen did Obama peak on this graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "2008"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00204.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the value of Refused segment 2?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00552.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of graph whose value is 40 in 2017?"
+      },
+      {
+        "from": "gpt",
+        "value": "Red"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00086.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of U.S. who say scientists should take an active role in policy debates?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.6"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00456.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the average of all the three biggest value of the chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "33"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00695.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the ratio of smallest and largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.047916667"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00369.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in % saying that there is solid evidence of warming among Democrats and Republicans in 2012?"
+      },
+      {
+        "from": "gpt",
+        "value": "37"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00377.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the largest value in the graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.43"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00370.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year the value of orange graph is 36?"
+      },
+      {
+        "from": "gpt",
+        "value": "2013"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00030.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent says Yes that they receive payment on their cell phone?"
+      },
+      {
+        "from": "gpt",
+        "value": "56"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00639.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the ratio of smallest segment and second largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.07407"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00779.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn the pie chart, what is A great deal percentage?"
+      },
+      {
+        "from": "gpt",
+        "value": "22"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00462.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFor how many years has the oppose line been higher than the favor line?"
+      },
+      {
+        "from": "gpt",
+        "value": "5"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00415.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the second least difference in the two voters' opinions?"
+      },
+      {
+        "from": "gpt",
+        "value": "29"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00059.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the U.S. Hispanic population in 2010 (in millions)?"
+      },
+      {
+        "from": "gpt",
+        "value": "50.7"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00114.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many times the value show 35 in the Democratic leaders?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00442.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the ratio of largest segment and sum of two smallest segment (A:B)?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.626388889"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00555.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much percent of americans say online classes provides equal educational value?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.3"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00474.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the median of orange graph from 2002 to 2004 greater than the median of green graph from 2012 to 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00287.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in value of Here to stay and Will be eliminated?"
+      },
+      {
+        "from": "gpt",
+        "value": "6"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00613.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the total of add up value of largest slice and smallest slice value in the chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "53"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00255.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the add up value of all the smallest three segments is greater then the largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00523.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ratio between green and blue segment in the pie chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.0857"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00647.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow much more percent of total registered Republicans than total registered democrats?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.015"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00459.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the percentage of Don't know in the chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "14"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00516.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the ratio of smallest and second largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.048611111"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00573.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the value of largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.77"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00736.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat color is the segment for women?"
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00766.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of the biggest segment of the graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "orange"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00798.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the percentage value of smallest segment 7?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00726.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many segment values exceed 30%?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00669.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many lines are in the graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "3"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00410.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the sum of Mostly disagree ,Completely disagree,Don't know is more then the sum of Mostly agree and Completely agree?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00611.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in value Heard nothing/Dk and Heard a little?"
+      },
+      {
+        "from": "gpt",
+        "value": "10"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00719.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of \"Support\" pie of the graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "Green"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00692.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's ratio between answering yes and no?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.309722222"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00483.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the rightmost value of light brown graph 58?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00200.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the sum of all the segments whose value is below 30?"
+      },
+      {
+        "from": "gpt",
+        "value": "60"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00725.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen do blue lines reach their peak?"
+      },
+      {
+        "from": "gpt",
+        "value": "2018"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00047.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFind missing data- 25, 25, 25, 40, 40, 50, 60, 65, 75?"
+      },
+      {
+        "from": "gpt",
+        "value": "33"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00216.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "서비스 요금은 얼마인가요?"
+      },
+      {
+        "role": "assistant",
+        "content": "25150"
+      }
+    ],
+    "images": [
+      "../llama_factory_data/images_cord/train_1.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many color are shown in the Pie chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00786.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAverage the minimum opinion percentages of the three scenarios?"
+      },
+      {
+        "from": "gpt",
+        "value": "14.67"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00409.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does the Green segment represent in the graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "Local news programming"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00430.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ratio between Not too much/not at all vs some?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.9744"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00463.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many years are covered by the line graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00180.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the value of Accepted graph in 2011?"
+      },
+      {
+        "from": "gpt",
+        "value": "58"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00402.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is China's economic strength in 2016?"
+      },
+      {
+        "from": "gpt",
+        "value": "50"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00100.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year there was lowest value who say Alternative sources such as wind ,solar should be more important priority for addressing America's energy supply?"
+      },
+      {
+        "from": "gpt",
+        "value": "2013"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00194.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the value of leftmost blue data point?"
+      },
+      {
+        "from": "gpt",
+        "value": "56"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00374.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the ratio between the percentage of Indians who are dissatisfied versus the ones who are satisfied with the country's directon?"
+      },
+      {
+        "from": "gpt",
+        "value": "2.414"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00627.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the ratio of smallest orange and green data point?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.09375"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00339.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the difference between two largest segment greater than smallest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00653.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year the gap between the positive and negative ratings is the largest?"
+      },
+      {
+        "from": "gpt",
+        "value": "2018"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00069.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAfter which years the two lines crosses?"
+      },
+      {
+        "from": "gpt",
+        "value": "2008"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00424.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich nation has higher data?"
+      },
+      {
+        "from": "gpt",
+        "value": "China"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00224.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference of value in Widowed and Separated?"
+      },
+      {
+        "from": "gpt",
+        "value": "7"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00701.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "메뉴 'SPGTHY BOLOGNASE'의 가격은 얼마인가요?"
+      },
+      {
+        "role": "assistant",
+        "content": "58000"
+      }
+    ],
+    "images": [
+      "../llama_factory_data/images_cord/train_1.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "세금(tax) 금액은 얼마인가요?"
+      },
+      {
+        "role": "assistant",
+        "content": "144695"
+      }
+    ],
+    "images": [
+      "../llama_factory_data/images_cord/train_0.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum value of Support Dem candidate and Support Rep candidates in the year Oct 14?"
+      },
+      {
+        "from": "gpt",
+        "value": "131"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00079.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat color shows 8 % in the Pie graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00566.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum favourable  value in the year 2014 and 2015?"
+      },
+      {
+        "from": "gpt",
+        "value": "95"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00003.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the color of Don't know segment grey?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00620.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent of opinions was 6%?"
+      },
+      {
+        "from": "gpt",
+        "value": "Recovering strongly"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00602.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference between the percentage of bad thing and good thing?"
+      },
+      {
+        "from": "gpt",
+        "value": "52"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00517.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the Favorable number for the year 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "63"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00148.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the value of the largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "50"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00546.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich color shows 8 percent in the Pie segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "Blue"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00488.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year there was highest good current economic situation in our country?"
+      },
+      {
+        "from": "gpt",
+        "value": "2017"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00188.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum total of Russia favourability in U.S?"
+      },
+      {
+        "from": "gpt",
+        "value": "329"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00157.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference between the percentage of Acceptable and Unacceptable?"
+      },
+      {
+        "from": "gpt",
+        "value": "20"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00775.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nTake difference between two largest segment, add it to smallest segment, what's the result?"
+      },
+      {
+        "from": "gpt",
+        "value": "227"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00709.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the percentage of favoring democracy larger than the sum of other two attitudes in 2014?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00291.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nAs per the graph, is the share of Temporary lawful residents lowest?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00497.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat the difference in No confidence and Confidence?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00661.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the percentage value of second smallest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "8"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00730.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the percentage value of pink segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "26"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00520.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the median value of green graph from 2011 to 2015?"
+      },
+      {
+        "from": "gpt",
+        "value": "61"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00031.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen does the line of favor reach the peak?"
+      },
+      {
+        "from": "gpt",
+        "value": "44295"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00416.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nTake sum of two smallest segment, multiply it by 3, is the result equal to third largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00795.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the average population from 2000 to 2016?"
+      },
+      {
+        "from": "gpt",
+        "value": "48"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00147.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the value of Satisfied segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00576.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the total of all the Unfavorable graph values below 35 greater than highest value of Favorable graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00267.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWjhat is the average of the biggest dip of the bad and good sentiment line?"
+      },
+      {
+        "from": "gpt",
+        "value": "35.5"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00063.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference between largest pie section  and the smallest pie section?"
+      },
+      {
+        "from": "gpt",
+        "value": "49"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00587.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum difference of value in Large and Small in the year 2002?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00327.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does Blue color  shows in the pie graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "Small/not a problem"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00644.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"
+      },
+      {
+        "role": "assistant",
+        "content": "5"
+      }
+    ],
+    "images": [
+      "../llama_factory_data/images_cord/train_11.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the color of Oppose line lighter than Favor line?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00434.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich category the light green line denotes here?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00162.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the color of the graph orange, whose lowest value is 4?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00242.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percentage does the data point for Obama have in 2009?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.37"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00043.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the maximum value of blue line?"
+      },
+      {
+        "from": "gpt",
+        "value": "64"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00161.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn 2013, how many people were in favor of Democracy, even with some risk of political instability.?"
+      },
+      {
+        "from": "gpt",
+        "value": "51"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00344.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the least value of the two lines?"
+      },
+      {
+        "from": "gpt",
+        "value": "41"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00378.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many years have value 14 in China?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00141.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the percentage of people choosing not subjected to additional scrutiny?"
+      },
+      {
+        "from": "gpt",
+        "value": "61"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00754.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat segment has value of 26% in the Pie chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00638.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the occurrence of 44 data point in light blue graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "2"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00405.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich color has the highest value in the Pie chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "Green"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00684.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nDK is smallest segment, is it true?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00796.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the lowest value of Favourable view of US?"
+      },
+      {
+        "from": "gpt",
+        "value": "15"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00158.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is 33% answer to the question?"
+      },
+      {
+        "from": "gpt",
+        "value": "Usability problem"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00782.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the value of lower graph in 1969?"
+      },
+      {
+        "from": "gpt",
+        "value": "12"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00348.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat percent shows Never married in the Pie chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "27"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00700.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich sentiment has a positive change from 2007 to 2016?"
+      },
+      {
+        "from": "gpt",
+        "value": "Good"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00207.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhich line is always above the other?"
+      },
+      {
+        "from": "gpt",
+        "value": "Bad"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00206.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the rightmost value of Oppose graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "48"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00444.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIn which year the value was 86?"
+      },
+      {
+        "from": "gpt",
+        "value": "1965"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00190.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the the average of all the values below 30?"
+      },
+      {
+        "from": "gpt",
+        "value": "19"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00023.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFind the  percentage whose value occupied most in the pie chart?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.76"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00646.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the color of smallest segment of the graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "gray"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00666.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the difference between the percentage of biggest face and smallest face?"
+      },
+      {
+        "from": "gpt",
+        "value": "61"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00481.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat does the yellow line represent?"
+      },
+      {
+        "from": "gpt",
+        "value": "Unfavorable"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00198.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the median value of the graph?"
+      },
+      {
+        "from": "gpt",
+        "value": "40"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00217.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the sum of the largest difference and the smallest difference in opinions between the two candidates?"
+      },
+      {
+        "from": "gpt",
+        "value": "18"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00381.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the median of all the segments greater than sum of two smallest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00637.png"
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "서비스 요금은 얼마인가요?"
+      },
+      {
+        "role": "assistant",
+        "content": "9600"
+      }
+    ],
+    "images": [
+      "../llama_factory_data/images_cord/train_3.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the add up percentage of dark brown and gray share?"
+      },
+      {
+        "from": "gpt",
+        "value": "68"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00479.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the median of three largest segment?"
+      },
+      {
+        "from": "gpt",
+        "value": "30"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00707.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the rightmost value of green graph 12.5?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00104.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nThe three smallest slices of the graph, add up to what?"
+      },
+      {
+        "from": "gpt",
+        "value": "0.43"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00499.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many times cut off military aid is greater than continue military aid?"
+      },
+      {
+        "from": "gpt",
+        "value": "1.96"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00781.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat is the difference in value of working age population with immigration and without immigration in the year 2035?"
+      },
+      {
+        "from": "gpt",
+        "value": "17"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00191.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the Total add up value of Allowed to refuse services and Required to provide services?"
+      },
+      {
+        "from": "gpt",
+        "value": "96"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00531.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhat's the value of green bar in 2017?"
+      },
+      {
+        "from": "gpt",
+        "value": "34"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00176.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the value of Confidence in US president trump more then Favourable view of US?"
+      },
+      {
+        "from": "gpt",
+        "value": "Yes"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00159.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nIs the sum of Other and Job related more then sum of Housing,Retired and Household/family?"
+      },
+      {
+        "from": "gpt",
+        "value": "No"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00593.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nWhen does the favorable view of US reach the peak?"
+      },
+      {
+        "from": "gpt",
+        "value": "2015"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00118.png"
+    ]
+  },
+  {
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHow many modes of news channel are mentions?"
+      },
+      {
+        "from": "gpt",
+        "value": "4"
+      }
+    ],
+    "images": [
+      "F:\\BS\\docs_lm_ko\\scripts\\chart_aug\\images\\chart_00428.png"
+    ]
+  }
+]

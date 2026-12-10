@@ -1,0 +1,26 @@
+### 模型与数据
+model_name_or_path: Qwen/Qwen2-VL-2B-Instruct
+dataset: ko_doc_train
+template: qwen2_vl
+finetuning_type: lora
+
+### 输出路径
+output_dir: ../outputs/lora_qwen2vl_fixed
+logging_steps: 1
+save_steps: 10
+plot_loss: true
+
+### 训练参数 (关键修改)
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4  # 有效 Batch Size = 4
+learning_rate: 1.0e-4           # 稍微调大一点学习率，促进收敛
+num_train_epochs: 5.0           # 增加到 5 轮
+lr_scheduler_type: cosine
+warmup_ratio: 0.1
+bf16: true                      # 保持 bf16
+ddp_timeout: 180000000
+
+### LoRA 参数
+lora_rank: 16
+lora_alpha: 32
+lora_target: all                # 全量 LoRA，确保视觉模块也被训练到

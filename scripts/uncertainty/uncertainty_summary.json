@@ -1,0 +1,13 @@
+{
+  "n_items": 40,
+  "n_skipped": 0,
+  "n_skipped_no_image": 0,
+  "accuracy_EM_or_Match": 0.725,
+  "ECE": 0.1627,
+  "AUROC": 0.8777,
+  "AUROC_note": "正类=答错, 分数=token熵; 越接近1说明熵越能识别错答; 0.5=无区分力",
+  "n_wrong": 11,
+  "n_correct": 29,
+  "entropy_mean_correct": 0.15874,
+  "entropy_mean_wrong": 0.6113
+}

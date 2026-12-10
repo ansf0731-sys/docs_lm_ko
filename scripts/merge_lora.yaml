@@ -1,0 +1,9 @@
+### merge lora into base
+model_name_or_path: Qwen/Qwen2-VL-2B-Instruct
+adapter_name_or_path: F:\BS\docs_lm_ko\outputs\lora_qwen2vl_ko_doc_v4
+template: qwen2_vl
+trust_remote_code: true
+export_dir: F:\BS\docs_lm_ko\outputs\merged_qwen2vl_ko_doc_v4
+export_size: 2
+export_device: cpu
+export_legacy_format: false

@@ -1,0 +1,267 @@
+{
+  "summary": {
+    "model": "F:\\BS\\docs_lm_ko\\outputs\\merged_qwen2vl_ko_doc",
+    "EM": 0.0,
+    "ANLS": 0.025,
+    "Fuzzy": 0.1257,
+    "count": 20
+  },
+  "details": [
+    {
+      "id": 1,
+      "question": "이 보고서의 발간 기관은 어디인가요?",
+      "answer": [
+        "한국은행"
+      ],
+      "prediction": "이 보고서의 발간 기관은 한국경제연구원입니다.",
+      "page": "page1.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.1667
+    },
+    {
+      "id": 2,
+      "question": "보고서 제목은 무엇인가요?",
+      "answer": [
+        "경제전망보고서"
+      ],
+      "prediction": "보고서 제목은 \"2022년 중 세계경제 동향과 향후 전망\"입니다.",
+      "page": "page1.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.2424
+    },
+    {
+      "id": 3,
+      "question": "발간 연도는 몇 년도인가요?",
+      "answer": [
+        "2025"
+      ],
+      "prediction": "발간 연도는 2022년입니다.",
+      "page": "page1.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.3529
+    },
+    {
+      "id": 4,
+      "question": "2025년 경제성장률 전망치는 몇 %인가요?",
+      "answer": [
+        "1.9",
+        "1.9%"
+      ],
+      "prediction": "2025년 경제성장률 전망치는 몇 %인가요?",
+      "page": "page2.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.0
+    },
+    {
+      "id": 5,
+      "question": "2026년 경제성장률 전망치는 몇 %인가요?",
+      "answer": [
+        "2.1",
+        "2.1%"
+      ],
+      "prediction": "2026년 경제성장률 전망치는 몇 %인가요?",
+      "page": "page2.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.1
+    },
+    {
+      "id": 6,
+      "question": "소비자물가 상승률 전망치는 몇 %인가요?",
+      "answer": [
+        "2.0",
+        "2.0%"
+      ],
+      "prediction": "소비자물가 상승률 전망치는 1.6%인가요.",
+      "page": "page2.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.0
+    },
+    {
+      "id": 7,
+      "question": "수출 증가율 전망치는 몇 %인가요?",
+      "answer": [
+        "3.5",
+        "3.5%"
+      ],
+      "prediction": "수출 증가율 전망치는 2.9%인가요.",
+      "page": "page3.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.0
+    },
+    {
+      "id": 8,
+      "question": "수입 증가율 전망치는 몇 %인가요?",
+      "answer": [
+        "2.8",
+        "2.8%"
+      ],
+      "prediction": "수입 증가율 전망치는 2.2%인가요.",
+      "page": "page3.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.125
+    },
+    {
+      "id": 9,
+      "question": "경상수지 흑자 규모는 얼마인가요?",
+      "answer": [
+        "450억 달러"
+      ],
+      "prediction": "경상수지 흑자 규모는 2.6입니다.",
+      "page": "page3.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.0
+    },
+    {
+      "id": 10,
+      "question": "실업률 전망치는 몇 %인가요?",
+      "answer": [
+        "2.5",
+        "2.5%"
+      ],
+      "prediction": "3.5%",
+      "page": "page4.png",
+      "EM": 0.0,
+      "ANLS": 0.5,
+      "Fuzzy": 0.5
+    },
+    {
+      "id": 11,
+      "question": "가계부채 증가율은 몇 %인가요?",
+      "answer": [
+        "3.2",
+        "3.2%"
+      ],
+      "prediction": "가계부채 증가율은 9.1%인가요.",
+      "page": "page4.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.0
+    },
+    {
+      "id": 12,
+      "question": "주택가격 상승률 전망치는 몇 %인가요?",
+      "answer": [
+        "1.5",
+        "1.5%"
+      ],
+      "prediction": "주택가격 상승률 전망치는 9.1%인가요.",
+      "page": "page4.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.1111
+    },
+    {
+      "id": 13,
+      "question": "제조업 생산 증가율은 몇 %인가요?",
+      "answer": [
+        "2.0",
+        "2.0%"
+      ],
+      "prediction": "제조업 생산 증가율은 1.7%인가요.",
+      "page": "page5.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.0
+    },
+    {
+      "id": 14,
+      "question": "설비투자 증가율은 몇 %인가요?",
+      "answer": [
+        "4.5",
+        "4.5%"
+      ],
+      "prediction": "설비투자 증가율은 1.5%인가요.",
+      "page": "page5.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.1333
+    },
+    {
+      "id": 15,
+      "question": "건설투자 증가율은 몇 %인가요?",
+      "answer": [
+        "-1.0",
+        "-1.0%"
+      ],
+      "prediction": "건설투자 증가율은 1.7%인가요.",
+      "page": "page5.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.1333
+    },
+    {
+      "id": 16,
+      "question": "민간소비 증가율은 몇 %인가요?",
+      "answer": [
+        "2.3",
+        "2.3%"
+      ],
+      "prediction": "대외거래의 경우 수출입(통관기준) 모두 전년대비 높은 증가세를 지속하였으",
+      "page": "page6.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.0
+    },
+    {
+      "id": 17,
+      "question": "정부소비 증가율은 몇 %인가요?",
+      "answer": [
+        "1.8",
+        "1.8%"
+      ],
+      "prediction": "정부소비 증가율은 1.5%인가요.",
+      "page": "page6.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.1333
+    },
+    {
+      "id": 18,
+      "question": "물가 안정 목표치는 몇 %인가요?",
+      "answer": [
+        "2.0",
+        "2%"
+      ],
+      "prediction": "물가 안정 목표치는 2.0%인가요.",
+      "page": "page6.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.2667
+    },
+    {
+      "id": 19,
+      "question": "기준금리는 몇 %인가요?",
+      "answer": [
+        "3.0",
+        "3.0%",
+        "3%"
+      ],
+      "prediction": "기준금리는 1%인가요.",
+      "page": "page7.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.0
+    },
+    {
+      "id": 20,
+      "question": "원달러 환율 전망치는 얼마인가요?",
+      "answer": [
+        "1300원"
+      ],
+      "prediction": "1. 1.5%",
+      "page": "page7.png",
+      "EM": 0.0,
+      "ANLS": 0.0,
+      "Fuzzy": 0.25
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{"messages": [{"role": "user", "content": "이 영수증의 총 결제 금액은 얼마인가요?"}, {"role": "assistant", "content": "1591600"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "소계(subtotal) 금액은 얼마인가요?"}, {"role": "assistant", "content": "1346000"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "세금(tax) 금액은 얼마인가요?"}, {"role": "assistant", "content": "144695"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "서비스 요금은 얼마인가요?"}, {"role": "assistant", "content": "100950"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"}, {"role": "assistant", "content": "22"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴는 무엇인가요?"}, {"role": "assistant", "content": "Bbk Panggang Sam"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴의 가격은 얼마인가요?"}, {"role": "assistant", "content": "366000"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Tahu Telor Asin'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "40000"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Nasi Goreng Samb'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "70000"}], "images": ["../llama_factory_data/images_cord/train_0.png"]}
+{"messages": [{"role": "user", "content": "이 영수증의 총 결제 금액은 얼마인가요?"}, {"role": "assistant", "content": "580965"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "소계(subtotal) 금액은 얼마인가요?"}, {"role": "assistant", "content": "503000"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "세금(tax) 금액은 얼마인가요?"}, {"role": "assistant", "content": "52815"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "서비스 요금은 얼마인가요?"}, {"role": "assistant", "content": "25150"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"}, {"role": "assistant", "content": "6"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴는 무엇인가요?"}, {"role": "assistant", "content": "WAGYU RIBEYE"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴의 가격은 얼마인가요?"}, {"role": "assistant", "content": "195000"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'SPGTHY BOLOGNASE'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "58000"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'WAGYU RIBEYE'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "195000"}], "images": ["../llama_factory_data/images_cord/train_1.png"]}
+{"messages": [{"role": "user", "content": "이 영수증의 총 결제 금액은 얼마인가요?"}, {"role": "assistant", "content": "334000"}], "images": ["../llama_factory_data/images_cord/train_2.png"]}
+{"messages": [{"role": "user", "content": "소계(subtotal) 금액은 얼마인가요?"}, {"role": "assistant", "content": "334000"}], "images": ["../llama_factory_data/images_cord/train_2.png"]}
+{"messages": [{"role": "user", "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"}, {"role": "assistant", "content": "5"}], "images": ["../llama_factory_data/images_cord/train_2.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴는 무엇인가요?"}, {"role": "assistant", "content": "HAKAU UDANG"}], "images": ["../llama_factory_data/images_cord/train_2.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴의 가격은 얼마인가요?"}, {"role": "assistant", "content": "92000"}], "images": ["../llama_factory_data/images_cord/train_2.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'TAHU GORENG CRISPY'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "60000"}], "images": ["../llama_factory_data/images_cord/train_2.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'BAKPAO BKR C CRISPY'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "42000"}], "images": ["../llama_factory_data/images_cord/train_2.png"]}
+{"messages": [{"role": "user", "content": "이 영수증의 총 결제 금액은 얼마인가요?"}, {"role": "assistant", "content": "302016"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "소계(subtotal) 금액은 얼마인가요?"}, {"role": "assistant", "content": "259000"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "세금(tax) 금액은 얼마인가요?"}, {"role": "assistant", "content": "52416"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "서비스 요금은 얼마인가요?"}, {"role": "assistant", "content": "9600"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"}, {"role": "assistant", "content": "3"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴는 무엇인가요?"}, {"role": "assistant", "content": "Chicken H-H"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴의 가격은 얼마인가요?"}, {"role": "assistant", "content": "190000"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Chicken H-H'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "190000"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Ades'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "10000"}], "images": ["../llama_factory_data/images_cord/train_3.png"]}
+{"messages": [{"role": "user", "content": "이 영수증의 총 결제 금액은 얼마인가요?"}, {"role": "assistant", "content": "261333"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "소계(subtotal) 금액은 얼마인가요?"}, {"role": "assistant", "content": "221000"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "세금(tax) 금액은 얼마인가요?"}, {"role": "assistant", "content": "23758"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "서비스 요금은 얼마인가요?"}, {"role": "assistant", "content": "16575"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"}, {"role": "assistant", "content": "5"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴는 무엇인가요?"}, {"role": "assistant", "content": "Spaghetti ChickPesto"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴의 가격은 얼마인가요?"}, {"role": "assistant", "content": "55000"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Iced Cappuccino'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "33000"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'BangBang Chick Wings'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "49000"}], "images": ["../llama_factory_data/images_cord/train_5.png"]}
+{"messages": [{"role": "user", "content": "이 영수증의 총 결제 금액은 얼마인가요?"}, {"role": "assistant", "content": "61799"}], "images": ["../llama_factory_data/images_cord/train_6.png"]}
+{"messages": [{"role": "user", "content": "소계(subtotal) 금액은 얼마인가요?"}, {"role": "assistant", "content": "56181"}], "images": ["../llama_factory_data/images_cord/train_6.png"]}
+{"messages": [{"role": "user", "content": "세금(tax) 금액은 얼마인가요?"}, {"role": "assistant", "content": "5618"}], "images": ["../llama_factory_data/images_cord/train_6.png"]}
+{"messages": [{"role": "user", "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"}, {"role": "assistant", "content": "2"}], "images": ["../llama_factory_data/images_cord/train_6.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴는 무엇인가요?"}, {"role": "assistant", "content": "BASO TAHU"}], "images": ["../llama_factory_data/images_cord/train_6.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴의 가격은 얼마인가요?"}, {"role": "assistant", "content": "43181"}], "images": ["../llama_factory_data/images_cord/train_6.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'BASO TAHU'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "43181"}], "images": ["../llama_factory_data/images_cord/train_6.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'ES JERUK'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "13000"}], "images": ["../llama_factory_data/images_cord/train_6.png"]}
+{"messages": [{"role": "user", "content": "이 영수증의 총 결제 금액은 얼마인가요?"}, {"role": "assistant", "content": "36.000"}], "images": ["../llama_factory_data/images_cord/train_8.png"]}
+{"messages": [{"role": "user", "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"}, {"role": "assistant", "content": "2"}], "images": ["../llama_factory_data/images_cord/train_8.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴는 무엇인가요?"}, {"role": "assistant", "content": "Kimchi P"}], "images": ["../llama_factory_data/images_cord/train_8.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴의 가격은 얼마인가요?"}, {"role": "assistant", "content": "36.000"}], "images": ["../llama_factory_data/images_cord/train_8.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Fre ice grentea'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "Rp 0.000"}], "images": ["../llama_factory_data/images_cord/train_8.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Kimchi P'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "36.000"}], "images": ["../llama_factory_data/images_cord/train_8.png"]}
+{"messages": [{"role": "user", "content": "이 영수증의 총 결제 금액은 얼마인가요?"}, {"role": "assistant", "content": "250107"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}
+{"messages": [{"role": "user", "content": "소계(subtotal) 금액은 얼마인가요?"}, {"role": "assistant", "content": "214.500"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}
+{"messages": [{"role": "user", "content": "세금(tax) 금액은 얼마인가요?"}, {"role": "assistant", "content": "22.737"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}
+{"messages": [{"role": "user", "content": "서비스 요금은 얼마인가요?"}, {"role": "assistant", "content": "12.870"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}
+{"messages": [{"role": "user", "content": "영수증에 주문한 메뉴 항목은 총 몇 개인가요?"}, {"role": "assistant", "content": "5"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴는 무엇인가요?"}, {"role": "assistant", "content": "Nila Bakar/Goreng"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}
+{"messages": [{"role": "user", "content": "가장 비싼 메뉴의 가격은 얼마인가요?"}, {"role": "assistant", "content": "27500"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Ayam Bakar'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "55.000"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}
+{"messages": [{"role": "user", "content": "메뉴 'Nila Bakar/Goreng'의 가격은 얼마인가요?"}, {"role": "assistant", "content": "27500"}], "images": ["../llama_factory_data/images_cord/train_11.png"]}

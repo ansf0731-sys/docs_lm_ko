@@ -1,0 +1,4 @@
+{"conversations": [{"from": "user", "value": "<image>\n질문에 한국어로 간결하게 답하세요: 미국 소비자물가 상승률이 6월에 기록한 정점(고점)은 몇 %인가요?"}, {"from": "assistant", "value": "9.1"}], "images": ["F:/BS/docs_lm_ko/outputs/pages/page4.png"]}
+{"conversations": [{"from": "user", "value": "<image>\n질문에 한국어로 간결하게 답하세요: 유로지역 경제가 2022년 중 둔화되는 데 주요 원인으로 지적된 사태는 무엇인가요?"}, {"from": "assistant", "value": "우크라이나 사태"}], "images": ["F:/BS/docs_lm_ko/outputs/pages/page5.png"]}
+{"conversations": [{"from": "user", "value": "<image>\n질문에 한국어로 간결하게 답하세요: 이 문서의 제목은 무엇인가요?"}, {"from": "assistant", "value": "2022년 중 세계경제 동향과 향후 전망"}], "images": ["F:/BS/docs_lm_ko/outputs/pages/page1.png"]}
+{"conversations": [{"from": "user", "value": "<image>\n질문에 한국어로 간결하게 답하세요: 미국 GDP 성장률(전기대비 연율)의 2022년 1/4분기는 몇 %인가요?"}, {"from": "assistant", "value": "-1.6"}], "images": ["F:/BS/docs_lm_ko/outputs/pages/page2.png"]}

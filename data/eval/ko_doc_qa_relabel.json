@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "page": "page1.png",
+    "question": "이 보고서의 발간 기관은 어디인가요?",
+    "answer": [
+      "한국은행"
+    ],
+    "model_read": "이 보고서의 발간 기관은 한국경제연구원입니다.",
+    "correct_answer": []
+  },
+  {
+    "id": 2,
+    "page": "page1.png",
+    "question": "보고서 제목은 무엇인가요?",
+    "answer": [
+      "경제전망보고서"
+    ],
+    "model_read": "보고서 제목은 \"2022년 중 세계경제 동향과 향후 전망\"입니다.",
+    "correct_answer": []
+  },
+  {
+    "id": 3,
+    "page": "page1.png",
+    "question": "발간 연도는 몇 년도인가요?",
+    "answer": [
+      "2025"
+    ],
+    "model_read": "발간 연도는 2022년입니다.",
+    "correct_answer": []
+  },
+  {
+    "id": 4,
+    "page": "page2.png",
+    "question": "2025년 경제성장률 전망치는 몇 %인가요?",
+    "answer": [
+      "1.9",
+      "1.9%"
+    ],
+    "model_read": "2025년 경제성장률 전망치는 몇 %인가요?",
+    "correct_answer": []
+  },
+  {
+    "id": 5,
+    "page": "page2.png",
+    "question": "2026년 경제성장률 전망치는 몇 %인가요?",
+    "answer": [
+      "2.1",
+      "2.1%"
+    ],
+    "model_read": "2026년 경제성장률 전망치는 몇 %인가요?",
+    "correct_answer": []
+  },
+  {
+    "id": 6,
+    "page": "page2.png",
+    "question": "소비자물가 상승률 전망치는 몇 %인가요?",
+    "answer": [
+      "2.0",
+      "2.0%"
+    ],
+    "model_read": "소비자물가 상승률 전망치는 1.6%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 7,
+    "page": "page3.png",
+    "question": "수출 증가율 전망치는 몇 %인가요?",
+    "answer": [
+      "3.5",
+      "3.5%"
+    ],
+    "model_read": "수출 증가율 전망치는 2.9%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 8,
+    "page": "page3.png",
+    "question": "수입 증가율 전망치는 몇 %인가요?",
+    "answer": [
+      "2.8",
+      "2.8%"
+    ],
+    "model_read": "수입 증가율 전망치는 2.2%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 9,
+    "page": "page3.png",
+    "question": "경상수지 흑자 규모는 얼마인가요?",
+    "answer": [
+      "450억 달러"
+    ],
+    "model_read": "경상수지 흑자 규모는 2.6입니다.",
+    "correct_answer": []
+  },
+  {
+    "id": 10,
+    "page": "page4.png",
+    "question": "실업률 전망치는 몇 %인가요?",
+    "answer": [
+      "2.5",
+      "2.5%"
+    ],
+    "model_read": "3.5%",
+    "correct_answer": []
+  },
+  {
+    "id": 11,
+    "page": "page4.png",
+    "question": "가계부채 증가율은 몇 %인가요?",
+    "answer": [
+      "3.2",
+      "3.2%"
+    ],
+    "model_read": "가계부채 증가율은 9.1%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 12,
+    "page": "page4.png",
+    "question": "주택가격 상승률 전망치는 몇 %인가요?",
+    "answer": [
+      "1.5",
+      "1.5%"
+    ],
+    "model_read": "주택가격 상승률 전망치는 9.1%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 13,
+    "page": "page5.png",
+    "question": "제조업 생산 증가율은 몇 %인가요?",
+    "answer": [
+      "2.0",
+      "2.0%"
+    ],
+    "model_read": "제조업 생산 증가율은 1.7%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 14,
+    "page": "page5.png",
+    "question": "설비투자 증가율은 몇 %인가요?",
+    "answer": [
+      "4.5",
+      "4.5%"
+    ],
+    "model_read": "설비투자 증가율은 1.5%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 15,
+    "page": "page5.png",
+    "question": "건설투자 증가율은 몇 %인가요?",
+    "answer": [
+      "-1.0",
+      "-1.0%"
+    ],
+    "model_read": "건설투자 증가율은 1.7%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 16,
+    "page": "page6.png",
+    "question": "민간소비 증가율은 몇 %인가요?",
+    "answer": [
+      "2.3",
+      "2.3%"
+    ],
+    "model_read": "대외거래의 경우 수출입(통관기준) 모두 전년대비 높은 증가세를 지속하였으",
+    "correct_answer": []
+  },
+  {
+    "id": 17,
+    "page": "page6.png",
+    "question": "정부소비 증가율은 몇 %인가요?",
+    "answer": [
+      "1.8",
+      "1.8%"
+    ],
+    "model_read": "정부소비 증가율은 1.5%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 18,
+    "page": "page6.png",
+    "question": "물가 안정 목표치는 몇 %인가요?",
+    "answer": [
+      "2.0",
+      "2%"
+    ],
+    "model_read": "물가 안정 목표치는 2.0%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 19,
+    "page": "page7.png",
+    "question": "기준금리는 몇 %인가요?",
+    "answer": [
+      "3.0",
+      "3.0%",
+      "3%"
+    ],
+    "model_read": "기준금리는 1.5%인가요.",
+    "correct_answer": []
+  },
+  {
+    "id": 20,
+    "page": "page7.png",
+    "question": "원달러 환율 전망치는 얼마인가요?",
+    "answer": [
+      "1300원"
+    ],
+    "model_read": "1. 2022년 중 일본 경제는 코로나19 확산, 글로벌 경기둔화 등으로 인",
+    "correct_answer": []
+  }
+]

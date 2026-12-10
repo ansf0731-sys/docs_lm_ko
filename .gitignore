@@ -1,8 +1,70 @@
-__pycache__/
-*.pyc
-outputs/pages/*.png
-outputs/evidence/*.png
-*.pptx
-*.docx
-checkpoints/
+# ============================================================
+# DocSLM Korean Document QA Project - .gitignore
+# 用途：排除超大模型权重与临时文件，保留代码/数据/结果/图表
+# ============================================================
+
+# ---------- 1. 模型权重与检查点（核心，必须排除）----------
+# GitHub 单文件 >100MB 会被拒绝推送；merged_qwen2vl_ko_doc_v4 约 3.8GB
+*.safetensors
 *.bin
+*.pth
+*.pt
+*.ckpt
+*.gguf
+outputs/merged_*/
+checkpoints/
+runs/
+wandb/
+
+# ---------- 2. Python 环境与编译缓存 ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+
+# ---------- 3. 训练/推理运行时产物 ----------
+logs/
+*.log
+.ipynb_checkpoints/
+.cache/
+data/processed/
+predictions/
+
+# ---------- 4. IDE 与编辑器临时文件 ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ---------- 5. 操作系统垃圾文件 ----------
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ---------- 6. 敏感信息（防止密钥泄露）----------
+.env
+.env.local
+.env.*.local
+secrets.yml
+*.pem
+*.key
+
+# ---------- 7. 可选：若 pages/images 过大导致整库逼近 1GB，
+#           取消下面两行注释即可作为兜底退路 ----------
+# outputs/pages/
+# scripts/chart_aug/images/

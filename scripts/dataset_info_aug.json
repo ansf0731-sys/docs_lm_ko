@@ -1,0 +1,14 @@
+{
+  "ko_doc_train_aug": {
+    "file_name": "ko_doc_qa_train_aug.json",
+    "formatting": "sharegpt",
+    "columns": { "messages": "conversations", "images": "images" },
+    "tags": { "role_tag": "from", "content_tag": "value", "user_tag": "human", "assistant_tag": "gpt", "system_tag": "system" }
+  },
+  "ko_doc_train_fs2": {
+    "file_name": "ko_doc_train_fs2.json",
+    "formatting": "sharegpt",
+    "columns": { "messages": "conversations", "images": "images" },
+    "tags": { "role_tag": "from", "content_tag": "value", "user_tag": "human", "assistant_tag": "gpt", "system_tag": "system" }
+  }
+}

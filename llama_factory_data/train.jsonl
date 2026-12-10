@@ -1,0 +1,16 @@
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 원달러 환율 전망치는 얼마인가요?"}, {"role": "assistant", "content": "1300원"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page7.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 소비자물가 상승률 전망치는 몇 %인가요?"}, {"role": "assistant", "content": "2.0"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page2.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 건설투자 증가율은 몇 %인가요?"}, {"role": "assistant", "content": "-1.0"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page5.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 2026년 경제성장률 전망치는 몇 %인가요?"}, {"role": "assistant", "content": "2.1"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page2.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 실업률 전망치는 몇 %인가요?"}, {"role": "assistant", "content": "2.5"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page4.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 설비투자 증가율은 몇 %인가요?"}, {"role": "assistant", "content": "4.5"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page5.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 민간소비 증가율은 몇 %인가요?"}, {"role": "assistant", "content": "2.3"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page6.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 기준금리는 몇 %인가요?"}, {"role": "assistant", "content": "3.0"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page7.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 수출 증가율 전망치는 몇 %인가요?"}, {"role": "assistant", "content": "3.5"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page3.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 제조업 생산 증가율은 몇 %인가요?"}, {"role": "assistant", "content": "2.0"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page5.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 물가 안정 목표치는 몇 %인가요?"}, {"role": "assistant", "content": "2.0"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page6.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 가계부채 증가율은 몇 %인가요?"}, {"role": "assistant", "content": "3.2"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page4.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 보고서 제목은 무엇인가요?"}, {"role": "assistant", "content": "경제전망보고서"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page1.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 주택가격 상승률 전망치는 몇 %인가요?"}, {"role": "assistant", "content": "1.5"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page4.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 발간 연도는 몇 년도인가요?"}, {"role": "assistant", "content": "2025"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page1.png"]}
+{"messages": [{"role": "user", "content": "<image> 질문에 한국어로 간결하게 답하세요: 정부소비 증가율은 몇 %인가요?"}, {"role": "assistant", "content": "1.8"}], "images": ["F:\\BS\\docs_lm_ko\\outputs\\pages\\page6.png"]}

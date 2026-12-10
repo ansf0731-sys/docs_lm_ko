@@ -1,0 +1,20 @@
+﻿idx,gold,pred,em,anls,correct
+4,[''],"The receipt shows the following items and their prices:
+
+1. Spaghetti Bolognese: 58,000
+2. Pepper: 165,000
+3. Well Done: 195,000
+4. Wagyu Ribeye: 19",0.0,0.0,0
+8,[''],"The receipt shows the following items and their prices:
+
+- 2 Ayam Bakar: 55,000
+- 2 Nasi Putih: 20,000
+- 1 Nila Bakar/Goreng: 27,500
+- 1",0.0,0.0,0
+9,['No'],Yes,0.0,0.0,0
+17,['2013'],2011,0.0,0.0,0
+25,['122'],123,0.0,0.0,0
+30,['122'],125,0.0,0.0,0
+31,['19800'],20140,0.0,0.0,0
+34,['91.5'],85,0.0,0.0,0
+36,['1.088889'],1.04545,0.0,0.0,0
